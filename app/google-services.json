@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767337092030",
+    "project_id": "shoptrackcrm",
+    "storage_bucket": "shoptrackcrm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767337092030:android:7ec1223126137754a09fef",
+        "android_client_info": {
+          "package_name": "com.yunusemireskikara.shoptrackcrm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ5yI1RROELLEoHwlthwd9RJ2VbR183EM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
